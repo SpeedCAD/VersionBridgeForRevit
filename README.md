@@ -47,7 +47,7 @@ Revit 2023 is the earliest target, so in Revit 2023 Version Bridge only opens ne
 This pre-release works for **60 days on each computer**, counted from the first time Version Bridge is used on it.
 Seven days before the trial ends, Version Bridge shows a notice with the date. When the trial ends, Save As is Revit's
 own again and newer files are refused as usual. New versions are published on the
-[Releases](https://github.com/SpeedCAD/Version_Bridge_for_Revit/releases) page.
+[Releases](https://github.com/SpeedCAD/VersionBridgeForRevit/releases) page.
 
 ## Not supported
 
@@ -71,7 +71,7 @@ families, parameters, schedules, annotations and sheets.
 
 ## Download and installation
 
-Download the installer only from [GitHub Releases](https://github.com/SpeedCAD/Version_Bridge_for_Revit/releases):
+Download the installer only from [GitHub Releases](https://github.com/SpeedCAD/VersionBridgeForRevit/releases):
 open the latest release and, under **Assets**, download the `.exe` file. Do not download installers that claim to
 be official from any other source.
 
@@ -120,7 +120,7 @@ in `%LOCALAPPDATA%\SCADtools\Version Bridge` are not deleted; you can delete tha
 
 ## Reporting a problem
 
-Open an [issue](https://github.com/SpeedCAD/Version_Bridge_for_Revit/issues/new/choose) with the **Conversion
+Open an [issue](https://github.com/SpeedCAD/VersionBridgeForRevit/issues/new/choose) with the **Conversion
 problem** template. It asks for:
 
 - the Revit version you used, the version of the file and the target version;

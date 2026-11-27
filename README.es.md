@@ -52,7 +52,7 @@ Revit 2023 es la versión de destino más antigua: en Revit 2023, Version Bridge
 Esta versión preliminar funciona **60 días en cada computador**, contados desde la primera vez que se usa Version
 Bridge en él. Siete días antes de que termine la prueba, Version Bridge muestra un aviso con la fecha. Cuando termina,
 Guardar como vuelve a ser el de Revit y los archivos más nuevos se rechazan como siempre. Las versiones nuevas se
-publican en la página [Releases](https://github.com/SpeedCAD/Version_Bridge_for_Revit/releases).
+publican en la página [Releases](https://github.com/SpeedCAD/VersionBridgeForRevit/releases).
 
 ## No compatible
 
@@ -78,7 +78,7 @@ alojados, familias, parámetros, tablas, anotaciones y planos.
 ## Descarga e instalación
 
 Descargue el instalador solo desde
-[GitHub Releases](https://github.com/SpeedCAD/Version_Bridge_for_Revit/releases): abra la última versión y, en
+[GitHub Releases](https://github.com/SpeedCAD/VersionBridgeForRevit/releases): abra la última versión y, en
 **Assets**, descargue el archivo `.exe`. No descargue instaladores que digan ser oficiales desde otros sitios.
 
 ### Instalar
@@ -127,7 +127,7 @@ registros de `%LOCALAPPDATA%\SCADtools\Version Bridge` no se borran; puede elimi
 
 ## Informar un problema
 
-Abra un [issue](https://github.com/SpeedCAD/Version_Bridge_for_Revit/issues/new/choose) con la plantilla
+Abra un [issue](https://github.com/SpeedCAD/VersionBridgeForRevit/issues/new/choose) con la plantilla
 **Conversion problem**, que pide:
 
 - la versión de Revit que usó, la versión del archivo y la versión de destino;
